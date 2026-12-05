@@ -58,3 +58,8 @@ function validateForm() {
         "solution-description": solutiondescription
     };
 }
+function isValid(validateForm)
+{
+    return Object.values(validateForm).every(value => value === true);
+
+}
