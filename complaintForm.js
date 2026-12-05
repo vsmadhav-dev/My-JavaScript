@@ -1,3 +1,4 @@
+const form = document.querySelector('form');
 let fullName = document.querySelector('#full-name');
 let email = document.querySelector('#email');
 let orderno = document.querySelector('#order-no');
@@ -63,3 +64,15 @@ function isValid(validateForm)
     return Object.values(validateForm).every(value => value === true);
 
 }
+form.addEventListener('change' , (e)=>{
+    const result = validateForm();
+    if(e.target.type == 'checkbox'){
+        document.querySelector('#complaints-group').style.borderColor = result['complaints-group'] ?  'green' : 'red'
+        document.querySelector('#complaint-description').style.borderColor = result['complaint-description'] ? 'green' : 'red'
+    }else if(e.target.type == "radio"){
+        document.querySelector('#solutions-group').style.borderColor = result['solutions-group'] ? 'green' : 'red'
+        document.querySelector('#solution-description').style.borderColor = result['solution-description'] ? 'green' : 'red'
+    }else{
+        e.target.style.borderColor = result[e.target.id]? 'green' : 'red'
+    }
+});
