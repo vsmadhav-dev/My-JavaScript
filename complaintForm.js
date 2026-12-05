@@ -76,3 +76,7 @@ form.addEventListener('change' , (e)=>{
         e.target.style.borderColor = result[e.target.id]? 'green' : 'red'
     }
 });
+form.addEventListener('submit' , (e)=> {
+    e.preventDefault();
+    isValid(validateForm)
+})
