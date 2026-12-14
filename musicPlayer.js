@@ -93,7 +93,27 @@ const playSong = id => {
     } else {
         audio.currentTime = userData.songCurrentTime;
     }
-    playButton.classList.add('playing');
     userData.currentSong = song;
-    audio.play()
+    playButton.classList.add("playing");
+    audio.play();
 };
+
+
+
+playButton.addEventListener("click", () => {
+    if (userData.currentSong === null) {
+        playSong(userData.songs[0].id);
+    } else {
+        playSong(userData.currentSong.id);
+    }
+});
+
+const songs = document.querySelectorAll(".playlist-song");
+
+songs.forEach((song) => {
+    const id = song.getAttribute("id").slice(5);
+    const songBtn = song.querySelector("button");
+    songBtn.addEventListener("click", () => {
+        playSong(Number(id));
+    });
+});
