@@ -98,6 +98,12 @@ const playSong = id => {
     audio.play();
 };
 
+const pauseSong = () => {
+    userData.songCurrentTime = audio.currentTime;
+    playButton.classList.remove("playing");
+    audio.pause();
+};
+
 
 
 playButton.addEventListener("click", () => {
@@ -117,3 +123,5 @@ songs.forEach((song) => {
         playSong(Number(id));
     });
 });
+
+pauseButton.addEventListener("click", pauseSong);
