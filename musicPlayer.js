@@ -108,12 +108,21 @@ const getCurrentSongIndex = () => userData.songs.indexOf(userData.currentSong);
 
 const getNextSong = () => userData.songs[getCurrentSongIndex() + 1];
 
+
+
 const playNextSong = () => {
     if (userData.currentSong === null) {
         playSong(userData.songs[0].id);
         return;
     }
-
+    const nextSong = getNextSong();
+    if (nextSong) {
+        playSong(nextSong.id);
+    } else {
+        userData.currentSong = null;
+        userData.songCurrentTime = 0;
+        pauseSong();
+    }
 };
 
 playButton.addEventListener("click", () => {
@@ -135,3 +144,5 @@ songs.forEach((song) => {
 });
 
 pauseButton.addEventListener("click", pauseSong);
+
+nextButton.addEventListener("click", playNextSong);
