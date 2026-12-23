@@ -1,0 +1,33 @@
+name: Sync project catalog
+
+on:
+  push:
+    paths:
+      - "*.js"
+      - "*.html"
+      - "README.md"
+      - "index.html"
+      - "scripts/sync_project_catalog.py"
+      - ".github/workflows/sync-project-catalog.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regenerate project listings
+        run: python3 scripts/sync_project_catalog.py
+      - name: Commit catalog updates
+        run: |
+          if git diff --quiet -- README.md index.html; then
+            echo "Project listings are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md index.html
+          git commit -m "docs: sync project catalog [skip ci]"
+          git push
