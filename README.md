@@ -94,6 +94,18 @@ These projects have an HTML interface and can be opened directly in a browser.
 | RSA Demonstration | [`RSAalgo.js`](RSAalgo.js) | Demonstrates toy modular encryption and decryption. |
 | Password Generator | [`passwordGenerator.js`](passwordGenerator.js) | Generates a random password-like string. |
 
+## Additional projects
+
+<!-- PROJECT-CATALOG:AUTO:START -->
+| Project | Entry point | Implementation | Function |
+| --- | --- | --- | --- |
+| Binary Converter | [`binary-converter.js`](binary-converter.js) | [`binary-converter.js`](binary-converter.js) | JavaScript project: Binary Converter. |
+| Customer Complaint Form | [`complaintForm.html`](complaintForm.html) | [`complaintForm.js`](complaintForm.js) | Open the browser-based Customer Complaint Form application. |
+| Date Conversion | [`dateConversion.js`](dateConversion.js) | [`dateConversion.js`](dateConversion.js) | JavaScript project: Date Conversion. |
+| Envelope Budgeter | [`envelopeBudgeter.html`](envelopeBudgeter.html) | [`envelopeBudgeter.js`](envelopeBudgeter.js) | Open the browser-based Envelope Budgeter application. |
+| Build a Music Player App | [`musicPlayer.html`](musicPlayer.html) | [`musicPlayer.js`](musicPlayer.js) | Open the browser-based Build a Music Player App application. |
+<!-- PROJECT-CATALOG:AUTO:END -->
+
 ## Archived entry point
 
 The original minimal `index.html` was preserved unchanged as [`legacy-index.html`](legacy-index.html). The new `index.html` is the project catalog.
