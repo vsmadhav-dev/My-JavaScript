@@ -102,6 +102,7 @@ These projects have an HTML interface and can be opened directly in a browser.
 | Binary Converter | [`binary-converter.js`](binary-converter.js) | [`binary-converter.js`](binary-converter.js) | JavaScript project: Binary Converter. |
 | Customer Complaint Form | [`complaintForm.html`](complaintForm.html) | [`complaintForm.js`](complaintForm.js) | Open the browser-based Customer Complaint Form application. |
 | Date Conversion | [`dateConversion.js`](dateConversion.js) | [`dateConversion.js`](dateConversion.js) | JavaScript project: Date Conversion. |
+| Drum Machine | [`drumMachine.html`](drumMachine.html) | [`drumMachine.js`](drumMachine.js) | Open the browser-based Drum Machine application. |
 | Envelope Budgeter | [`envelopeBudgeter.html`](envelopeBudgeter.html) | [`envelopeBudgeter.js`](envelopeBudgeter.js) | Open the browser-based Envelope Budgeter application. |
 | Build a Music Player App | [`musicPlayer.html`](musicPlayer.html) | [`musicPlayer.js`](musicPlayer.js) | Open the browser-based Build a Music Player App application. |
 <!-- PROJECT-CATALOG:AUTO:END -->
