@@ -105,6 +105,7 @@ These projects have an HTML interface and can be opened directly in a browser.
 | Drum Machine | [`drumMachine.html`](drumMachine.html) | [`drumMachine.js`](drumMachine.js) | Open the browser-based Drum Machine application. |
 | Envelope Budgeter | [`envelopeBudgeter.html`](envelopeBudgeter.html) | [`envelopeBudgeter.js`](envelopeBudgeter.js) | Open the browser-based Envelope Budgeter application. |
 | Build a Music Player App | [`musicPlayer.html`](musicPlayer.html) | [`musicPlayer.js`](musicPlayer.js) | Open the browser-based Build a Music Player App application. |
+| Nursery Catalog | [`nurseryCatalog.js`](nurseryCatalog.js) | [`nurseryCatalog.js`](nurseryCatalog.js) | JavaScript project: Nursery Catalog. |
 <!-- PROJECT-CATALOG:AUTO:END -->
 
 ## Archived entry point
