@@ -1,13 +1,13 @@
 const poll = new Map();
 function addOption(option){
     if(!option){
-        return `Option cannot be empty`
+        return `Option cannot be empty.`
     }
     else if(poll.has(option)){
         return `Option "${option}" already exists.`
     }else if(!poll.has(option)){
         poll.set(option , new Set());
-        return `Option ${option} added to the poll.`
+        return `Option "${option}" added to the poll.`
 
     }
 }
@@ -20,13 +20,22 @@ function vote(option , voterId){
             return `Voter ${voterId} has already voted for "${option}".`
         }else{
             voter.add(voterId);
-            return `Voter ${voterId} voter for "${option}".`
+            return `Voter ${voterId} voted for "${option}".`
         }
     }
 }
 function displayResults(){
-
+    const lines = ["Poll Results:"]
+    for(const [option , votes] of poll.entries()){
+        lines.push(`${option}: ${votes.size} votes`)
+    }
+    return lines.join("\n")
 }
+addOption("kl");
+addOption("l");
+vote("kl" , 2)
+vote("l" , 5)
 console.log(addOption("j"))
 console.log(vote("j" , 1))
 console.log(poll)
+console.log(displayResults())
