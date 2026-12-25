@@ -106,6 +106,7 @@ These projects have an HTML interface and can be opened directly in a browser.
 | Envelope Budgeter | [`envelopeBudgeter.html`](envelopeBudgeter.html) | [`envelopeBudgeter.js`](envelopeBudgeter.js) | Open the browser-based Envelope Budgeter application. |
 | Build a Music Player App | [`musicPlayer.html`](musicPlayer.html) | [`musicPlayer.js`](musicPlayer.js) | Open the browser-based Build a Music Player App application. |
 | Nursery Catalog | [`nurseryCatalog.js`](nurseryCatalog.js) | [`nurseryCatalog.js`](nurseryCatalog.js) | JavaScript project: Nursery Catalog. |
+| Voting System | [`votingSystem.js`](votingSystem.js) | [`votingSystem.js`](votingSystem.js) | JavaScript project: Voting System. |
 <!-- PROJECT-CATALOG:AUTO:END -->
 
 ## Archived entry point
